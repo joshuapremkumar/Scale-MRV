@@ -1,17 +1,12 @@
-# Open MRV
-Training materials for monitoring, reporting, and verification (MRV) of forests
+# Scale-MRV
+Training materials for monitoring, reporting, and verification (MRV) of Agroforestry and Rice-Based Carbon Projects
 
 ## Description
-*"OpenMRV is a free open-source platform providing access to forest-related MRV-support resources, such as training materials, tool manuals and technical guidance. Country documentation examples of standard operating procedures (SOPs), manuals, and calculations examples are also available. OpenMRV provides practical support resources that countries can use with their existing systems to generate mid or final outputs relevant to achieving set national MRV objectives. OpenMRV serves as a living library where countries can archive and access current and older versions of shared MRV-support resources. OpenMRV has been designed to enable users to connect with other GFOI resources including REDDcompass and the Registry of Tools to support the design and operationalization of Forest Measurement, Reporting and Verification."* (src: https://openmrv.org/web/guest/about)
+Scale-MRV is a complimentary, open-source online hub offering a wealth of resources to aid in the monitoring, reporting, and verification (MRV) of forestry projects. It provides practical support, including training guides, tool instructions, and technical advice. Users can also access country-specific examples of standard operating procedures (SOPs), manuals, and calculation sheets. This platform allows nations to generate key outputs for their national MRV goals using existing infrastructure. Functioning as a dynamic repository, Scale-MRV lets countries store and access shared resources, maintaining a historical record of all versions. It also offers direct links to other GFOI-related tools and information.
 
 ## Modules
 1. Image processing and land lover mapping
 2. Change detection methods
 3. Estimation of area and map accuracy
 
-## 📢 Add this repo to [Google Earth Engine](https://code.earthengine.google.com/) 🌎 (GEE) 📢
-To add the code repository 💾 directly to your GEE account, use the following 🔗:
-https://code.earthengine.google.com/?accept_repo=users/openmrv/MRV.
 
-## Additional information
-These materials have been integrated into the OpenMRV web platform; please visit: https://openmrv.org/home.
